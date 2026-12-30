@@ -4,7 +4,7 @@ const menu=document.querySelector('.menu'),nav=document.querySelector('nav');men
 (() => {
   const phrase = document.getElementById('hero-phrase');
   if (!phrase) return;
-  const terms = ['idea.', 'negocio.', 'próximo gran proyecto.'];
+  const terms = ['idea.', 'negocio.', 'proyecto.'];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let current = 0;
   let cycle;
