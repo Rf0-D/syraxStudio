@@ -1,0 +1,14 @@
+{
+  "name": "syrax-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24.0.0"},
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "npm run build && node --test scripts/site.test.mjs"
+  },
+  "dependencies": {"astro": "7.5.5"}
+}
