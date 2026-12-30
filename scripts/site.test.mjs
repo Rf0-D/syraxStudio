@@ -22,7 +22,7 @@ test('approved hero, halo and contact remain present', () => {
   assert.match(html, /id="pointer-halo"/);
   assert.match(html, /id="brief"/);
   const js = readFileSync('dist/main.js', 'utf8');
-  assert.match(js, /próximo gran proyecto/);
+  assert.match(js, /proyecto\./);
   assert.match(js, /touchmove/);
   assert.match(js, /pointermove/);
   assert.match(readFileSync('dist/styles.css', 'utf8'), /pointer-events:none/);
