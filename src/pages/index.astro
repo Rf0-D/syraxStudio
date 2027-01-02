@@ -2,23 +2,547 @@
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const asset = (path: string) => `${base}/${path}`;
 ---
+
+
+
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0b17"><meta name="description" content="syraxStudio — diseño y desarrollo web a medida. Landings, sitios web y plataformas digitales."><title>syraxStudio — Desarrollo web y soluciones digitales</title><link rel="icon" href={asset("assets/syrax.webp")}><link rel="stylesheet" href={asset("styles.css")}></head>
-<body>
-<div id="pointer-halo" aria-hidden="true"></div>
-<header class="header"><div class="wrap nav"><a class="brand" href="#inicio" aria-label="syraxStudio inicio"><img src={asset("assets/syrax.webp")} alt=""><span>syrax<span class="accent">Studio</span><i>.</i></span></a><button class="menu" aria-label="Abrir menú" aria-expanded="false">☰</button><nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#soluciones">Soluciones</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto" class="navcta">Conversemos</a></nav></div></header>
-<main id="inicio">
-<section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><span></span> ESTUDIO DIGITAL INDEPENDIENTE · CHILE</p><h1 class="hero-title" aria-label="Tu idea. Tu negocio. Tu proyecto.">Tu <em id="hero-phrase">idea.</em></h1><p class="lead">Diseñamos y desarrollamos experiencias web que conectan tu negocio con las personas. Desde una landing hasta una plataforma a medida.</p><div class="actions"><a class="button primary" href="#contacto">Hablemos de tu proyecto</a><a class="button ghost" href="#servicios">Explorar servicios</a></div></div><div class="hero-art"><div class="art-top"><span><b></b><b></b><b></b></span><span>syrax / creative lab</span></div><div class="art-image"><img src={asset("assets/syrax.webp")} alt="Mascota de syraxStudio: gato programador pixelado con capucha de dragón"></div><div class="art-bottom"><span>DESIGN <strong>+</strong> CODE <strong>+</strong> STRATEGY</span><span class="online">● BUILD MODE</span></div></div></section>
-<div class="strip"><div class="wrap"><span>Diseño con propósito</span><b>✦</b><span>Desarrollo a medida</span><b>✦</b><span>Experiencia responsive</span><b>✦</b><span>Soluciones escalables</span></div></div>
-<section class="section wrap" id="servicios"><div class="section-head"><div><p class="eyebrow">LO QUE HACEMOS</p><h2>De una idea a<br>una <em>solución real.</em></h2></div><p>Creamos productos digitales pensando en lo que tu negocio necesita hoy y en lo que puede llegar a ser mañana.</p></div><div class="services">
-<article><div class="service-icon">↗</div><h3>Landing pages</h3><p>Páginas enfocadas en presentar servicios, captar contactos y dar visibilidad a tu marca.</p><ul><li>Diseño adaptable</li><li>Optimización de rendimiento</li><li>Llamados a la acción</li></ul><a href="#contacto" data-service="Landing page">Consultar servicio</a></article>
-<article><div class="service-icon">⌘</div><h3>Sitios web</h3><p>Tu presencia digital profesional, con una experiencia cuidada y contenido fácil de explorar.</p><ul><li>Sitios corporativos y portafolios</li><li>SEO técnico inicial</li><li>Identidad visual</li></ul><a href="#contacto" data-service="Sitio web">Consultar servicio</a></article>
-<article><div class="service-icon">⌗</div><h3>Plataformas web</h3><p>Aplicaciones que digitalizan procesos, conectan servicios y resuelven necesidades específicas.</p><ul><li>Dashboards y sistemas de gestión</li><li>Integración de APIs</li><li>Autenticación y datos</li></ul><a href="#contacto" data-service="Plataforma web">Consultar servicio</a></article>
-<article><div class="service-icon">✳</div><h3>Soporte y evolución</h3><p>Acompañamiento técnico para mantener y mejorar tu proyecto después de su lanzamiento.</p><ul><li>Actualizaciones y mantenimiento</li><li>Hosting y despliegue</li><li>Mejoras funcionales</li></ul><a href="#contacto" data-service="Soporte y mantenimiento">Consultar servicio</a></article></div></section>
-<section class="solutions" id="soluciones"><div class="wrap section"><div class="section-head"><div><p class="eyebrow">POSIBILIDADES</p><h2>Construimos para<br><em>distintos desafíos.</em></h2></div><p>Explora ejemplos de lo que podemos desarrollar a partir de las necesidades de tu negocio.</p></div><div class="showcase">
-<article><div class="visual landing-mock"><div class="browser"><i></i><i></i><i></i><span>studio.example</span></div><div class="mock-page"><span class="mock-logo">NOVA<span>®</span></span><div class="mock-grid"><div><small>DISEÑO &amp; ESTRATEGIA</small><strong>Make it<br>matter.</strong><div class="mock-button">Descubre más</div></div><div class="orb"></div></div><div class="mock-foot"><span>01 / ABOUT</span><span>STUDIO NOVA</span></div></div></div><div class="show-caption"><div><h3>Presencia digital</h3><p>Landing para marcas, profesionales y negocios.</p></div><span>Concepto</span></div></article>
-<article><div class="visual dashboard-mock"><div class="browser"><i></i><i></i><i></i><span>panel.example</span></div><div class="dashboard"><aside><strong>pulse.</strong><span>Overview</span><span>Proyectos</span><span>Reportes</span><span>Ajustes</span></aside><div class="dash-content"><small>Vista general</small><div class="metrics"><div>Ventas<strong> $24k</strong></div><div>Proyectos<strong> 18</strong></div></div><div class="chart"><p>Actividad mensual</p><div class="bars"><i style="height:40%"></i><i style="height:64%"></i><i style="height:51%"></i><i style="height:77%"></i><i style="height:65%"></i><i style="height:85%"></i><i style="height:73%"></i><i style="height:96%"></i></div></div></div></div></div><div class="show-caption"><div><h3>Gestión y automatización</h3><p>Plataformas para administrar información y procesos.</p></div><span>Concepto</span></div></article></div></div></section>
-<section class="section wrap" id="proceso"><div class="section-head"><div><p class="eyebrow">CÓMO TRABAJAMOS</p><h2>Claridad de principio<br><em>a fin.</em></h2></div><p>Un proceso colaborativo, con decisiones claras y entregas alineadas a tus objetivos.</p></div><div class="process"><article><span>01</span><h3>Entender</h3><p>Conversamos sobre tu idea, objetivos, usuarios y alcance.</p></article><article><span>02</span><h3>Diseñar</h3><p>Definimos la experiencia, estructura y dirección visual.</p></article><article><span>03</span><h3>Construir</h3><p>Desarrollamos, integramos y probamos tu solución.</p></article><article><span>04</span><h3>Lanzar</h3><p>Publicamos el proyecto y acordamos su evolución.</p></article></div><div class="tech"><p>TECNOLOGÍAS QUE PODEMOS UTILIZAR</p><div><span>Astro</span><span>React</span><span>TypeScript</span><span>Next.js</span><span>Python</span><span>Django</span></div></div></section>
-<section class="contact" id="contacto"><div class="wrap contact-grid"><div><p class="eyebrow">EMPECEMOS</p><h2>¿Qué quieres<br><em>construir?</em></h2><p>Cuéntanos tu idea, incluso si todavía está tomando forma. Definamos juntos el siguiente paso.</p></div><form id="brief"><h3>Cuéntanos tu proyecto</h3><div class="formrow"><label>Nombre<input name="nombre" required placeholder="Tu nombre"></label><label>Correo<input name="correo" type="email" required placeholder="hola@ejemplo.cl"></label></div><label>¿Qué necesitas?<select name="servicio" required><option value="">Selecciona un servicio</option><option>Landing page</option><option>Sitio web</option><option>Plataforma web</option><option>Soporte y mantenimiento</option><option>Otro / no estoy seguro</option></select></label><label>Cuéntanos un poco<textarea name="detalle" rows="4" required placeholder="Objetivo, funcionalidades o idea inicial…"></textarea></label><button class="button primary" type="submit">Preparar solicitud</button><p class="form-note">Por ahora, puedes descargar tu solicitud. El canal de contacto directo está pendiente de configuración.</p><div id="result" hidden role="status"><p>Tu solicitud está lista para compartir.</p><button type="button" class="button ghost" id="download">Descargar solicitud</button></div></form></div></section>
-</main><footer><div class="wrap footer"><a href="#inicio" class="brand"><img src={asset("assets/syrax.webp")} alt=""><span>syrax<span class="accent">Studio</span><i>.</i></span></a><p>Diseño, desarrollo y tecnología con propósito.</p><span>© <span id="year">2026</span> syraxStudio · Chile</span></div></footer><script is:inline src={asset("main.js?v=2")}></script></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0b17" />
+    <meta
+      name="description"
+      content="syraxStudio — diseño y desarrollo web a medida. Landings, sitios web y plataformas digitales."
+    />
+
+    <title>syraxStudio — Desarrollo web y soluciones digitales</title>
+
+    <link rel="icon" href={asset("assets/syrax.webp")} />
+    <link rel="stylesheet" href={asset("styles.css?v=3")} />
+  </head>
+
+  <body>
+    <div id="pointer-halo" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="wrap nav">
+        <a class="brand" href="#inicio" aria-label="syraxStudio inicio">
+          <img src={asset("assets/syrax.webp")} alt="" />
+          <span>syrax<span class="accent">Studio</span><i>.</i></span>
+        </a>
+
+        <button
+          class="menu"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav aria-label="Principal">
+          <a href="#servicios">Servicios</a>
+          <a href="#soluciones">Soluciones</a>
+          <a href="#proceso">Cómo trabajamos</a>
+          <a href="#contacto" class="navcta">Conversemos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- HERO -->
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span></span> ESTUDIO DIGITAL INDEPENDIENTE · CHILE
+          </p>
+
+          <h1
+            class="hero-title"
+            aria-label="Tu idea. Tu negocio. Tu proyecto."
+          >
+            Tu <em id="hero-phrase">idea.</em>
+          </h1>
+
+          <p class="lead">
+            Diseñamos y desarrollamos experiencias web que conectan
+            tu negocio con las personas. Desde una landing hasta
+            una plataforma a medida.
+          </p>
+
+          <div class="actions">
+            <a class="button primary" href="#contacto">
+              Hablemos de tu proyecto
+            </a>
+
+            <a class="button ghost" href="#servicios">
+              Explorar servicios
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-top">
+            <span><b></b><b></b><b></b></span>
+            <span>syrax / creative lab</span>
+          </div>
+
+          <div class="art-image">
+            <img
+              src={asset("assets/syrax.webp")}
+              alt="Mascota de syraxStudio: gato programador pixelado con capucha de dragón"
+            />
+          </div>
+
+          <div class="art-bottom">
+            <span>
+              DESIGN <strong>+</strong>
+              CODE <strong>+</strong> STRATEGY
+            </span>
+
+            <span class="online">● BUILD MODE</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STRIP -->
+      <div class="strip">
+        <div class="wrap">
+          <span>Diseño con propósito</span>
+          <b>✦</b>
+          <span>Desarrollo a medida</span>
+          <b>✦</b>
+          <span>Experiencia responsive</span>
+          <b>✦</b>
+          <span>Soluciones escalables</span>
+        </div>
+      </div>
+
+      <!-- SERVICIOS -->
+      <section class="section wrap" id="servicios">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">LO QUE HACEMOS</p>
+
+            <h2>
+              De una idea a<br />
+              una <em>solución real.</em>
+            </h2>
+          </div>
+
+          <p>
+            Creamos productos digitales pensando en lo que tu
+            negocio necesita hoy y en lo que puede llegar a ser
+            mañana.
+          </p>
+        </div>
+
+        <div class="services">
+          <article>
+            <div class="service-icon">↗</div>
+
+            <h3>Landing pages</h3>
+
+            <p>
+              Páginas enfocadas en presentar servicios, captar
+              contactos y dar visibilidad a tu marca.
+            </p>
+
+            <ul>
+              <li>Diseño adaptable</li>
+              <li>Optimización de rendimiento</li>
+              <li>Llamados a la acción</li>
+            </ul>
+
+            <a href="#contacto" data-service="Landing page">
+              Consultar servicio
+            </a>
+          </article>
+
+          <article>
+            <div class="service-icon">⌘</div>
+
+            <h3>Sitios web</h3>
+
+            <p>
+              Tu presencia digital profesional, con una
+              experiencia cuidada y contenido fácil de explorar.
+            </p>
+
+            <ul>
+              <li>Sitios corporativos y portafolios</li>
+              <li>SEO técnico inicial</li>
+              <li>Identidad visual</li>
+            </ul>
+
+            <a href="#contacto" data-service="Sitio web">
+              Consultar servicio
+            </a>
+          </article>
+
+          <article>
+            <div class="service-icon">⌗</div>
+
+            <h3>Plataformas web</h3>
+
+            <p>
+              Aplicaciones que digitalizan procesos, conectan
+              servicios y resuelven necesidades específicas.
+            </p>
+
+            <ul>
+              <li>Dashboards y sistemas de gestión</li>
+              <li>Integración de APIs</li>
+              <li>Autenticación y datos</li>
+            </ul>
+
+            <a href="#contacto" data-service="Plataforma web">
+              Consultar servicio
+            </a>
+          </article>
+
+          <article>
+            <div class="service-icon">✳</div>
+
+            <h3>Soporte y evolución</h3>
+
+            <p>
+              Acompañamiento técnico para mantener y mejorar tu
+              proyecto después de su lanzamiento.
+            </p>
+
+            <ul>
+              <li>Actualizaciones y mantenimiento</li>
+              <li>Hosting y despliegue</li>
+              <li>Mejoras funcionales</li>
+            </ul>
+
+            <a
+              href="#contacto"
+              data-service="Soporte y mantenimiento"
+            >
+              Consultar servicio
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOLUCIONES -->
+      <section class="solutions" id="soluciones">
+        <div class="wrap section">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">POSIBILIDADES</p>
+
+              <h2>
+                Construimos para<br />
+                <em>distintos desafíos.</em>
+              </h2>
+            </div>
+
+            <p>
+              Explora ejemplos de lo que podemos desarrollar
+              a partir de las necesidades de tu negocio.
+            </p>
+          </div>
+
+          <div class="showcase">
+            <article>
+              <div class="visual landing-mock">
+                <div class="browser">
+                  <i></i><i></i><i></i>
+                  <span>studio.example</span>
+                </div>
+
+                <div class="mock-page">
+                  <span class="mock-logo">
+                    NOVA<span>®</span>
+                  </span>
+
+                  <div class="mock-grid">
+                    <div>
+                      <small>DISEÑO &amp; ESTRATEGIA</small>
+
+                      <strong>Make it<br />matter.</strong>
+
+                      <div class="mock-button">
+                        Descubre más
+                      </div>
+                    </div>
+
+                    <div class="orb"></div>
+                  </div>
+
+                  <div class="mock-foot">
+                    <span>01 / ABOUT</span>
+                    <span>STUDIO NOVA</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="show-caption">
+                <div>
+                  <h3>Presencia digital</h3>
+
+                  <p>
+                    Landing para marcas, profesionales y negocios.
+                  </p>
+                </div>
+
+                <span>Concepto</span>
+              </div>
+            </article>
+
+            <article>
+              <div class="visual dashboard-mock">
+                <div class="browser">
+                  <i></i><i></i><i></i>
+                  <span>panel.example</span>
+                </div>
+
+                <div class="dashboard">
+                  <aside>
+                    <strong>pulse.</strong>
+                    <span>Overview</span>
+                    <span>Proyectos</span>
+                    <span>Reportes</span>
+                    <span>Ajustes</span>
+                  </aside>
+
+                  <div class="dash-content">
+                    <small>Vista general</small>
+
+                    <div class="metrics">
+                      <div>Ventas<strong> $24k</strong></div>
+                      <div>Proyectos<strong> 18</strong></div>
+                    </div>
+
+                    <div class="chart">
+                      <p>Actividad mensual</p>
+
+                      <div class="bars">
+                        <i style="height:40%"></i>
+                        <i style="height:64%"></i>
+                        <i style="height:51%"></i>
+                        <i style="height:77%"></i>
+                        <i style="height:65%"></i>
+                        <i style="height:85%"></i>
+                        <i style="height:73%"></i>
+                        <i style="height:96%"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="show-caption">
+                <div>
+                  <h3>Gestión y automatización</h3>
+
+                  <p>
+                    Plataformas para administrar información
+                    y procesos.
+                  </p>
+                </div>
+
+                <span>Concepto</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESO -->
+      <section class="section wrap" id="proceso">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">CÓMO TRABAJAMOS</p>
+
+            <h2>
+              Claridad de principio<br />
+              <em>a fin.</em>
+            </h2>
+          </div>
+
+          <p>
+            Un proceso colaborativo, con decisiones claras
+            y entregas alineadas a tus objetivos.
+          </p>
+        </div>
+
+        <div class="process">
+          <article>
+            <span>01</span>
+            <h3>Entender</h3>
+            <p>
+              Conversamos sobre tu idea, objetivos, usuarios
+              y alcance.
+            </p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <h3>Diseñar</h3>
+            <p>
+              Definimos la experiencia, estructura y dirección
+              visual.
+            </p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <h3>Construir</h3>
+            <p>
+              Desarrollamos, integramos y probamos tu solución.
+            </p>
+          </article>
+
+          <article>
+            <span>04</span>
+            <h3>Lanzar</h3>
+            <p>
+              Publicamos el proyecto y acordamos su evolución.
+            </p>
+          </article>
+        </div>
+
+        <div class="tech">
+          <p>TECNOLOGÍAS QUE PODEMOS UTILIZAR</p>
+
+          <div>
+            <span>Astro</span>
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Next.js</span>
+            <span>Python</span>
+            <span>Django</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTO / FORMSPREE -->
+      <section class="contact" id="contacto">
+        <div class="wrap contact-grid">
+          <div>
+            <p class="eyebrow">EMPECEMOS</p>
+
+            <h2>
+              ¿Qué quieres<br />
+              <em>construir?</em>
+            </h2>
+
+            <p>
+              Cuéntanos tu idea, incluso si todavía está tomando
+              forma. Definamos juntos el siguiente paso.
+            </p>
+          </div>
+
+          <form
+            id="brief"
+            action="https://formspree.io/f/mljnkrpb"
+            method="POST"
+          >
+            <h3>Cuéntanos tu proyecto</h3>
+
+            <div class="formrow">
+              <label>
+                Nombre
+
+                <input
+                  name="nombre"
+                  required
+                  maxlength="100"
+                  autocomplete="name"
+                  placeholder="Tu nombre"
+                />
+              </label>
+
+              <label>
+                Correo
+
+                <input
+                  name="email"
+                  type="email"
+                  required
+                  maxlength="254"
+                  autocomplete="email"
+                  placeholder="hola@ejemplo.cl"
+                />
+              </label>
+            </div>
+
+            <label>
+              ¿Qué necesitas?
+
+              <select name="servicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option>Landing page</option>
+                <option>Sitio web</option>
+                <option>Plataforma web</option>
+                <option>Soporte y mantenimiento</option>
+                <option>Otro / no estoy seguro</option>
+              </select>
+            </label>
+
+            <label>
+              Cuéntanos un poco
+
+              <textarea
+                name="detalle"
+                rows="4"
+                required
+                maxlength="2000"
+                placeholder="Objetivo, funcionalidades o idea inicial…"
+              ></textarea>
+            </label>
+
+            <!-- Honeypot antispam -->
+            <input
+              type="text"
+              name="_gotcha"
+              hidden
+              tabindex="-1"
+              autocomplete="off"
+            />
+
+            <button
+              id="submit-brief"
+              class="button primary"
+              type="submit"
+            >
+              Enviar solicitud
+            </button>
+
+            <p class="form-note">
+              Utilizaremos tus datos para contactarte respecto
+              a tu solicitud. El envío se procesa mediante Formspree.
+            </p>
+
+            <!-- Resultado del envío -->
+            <p id="result" role="status" aria-live="polite" hidden>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="wrap footer">
+        <a href="#inicio" class="brand">
+          <img src={asset("assets/syrax.webp")} alt="" />
+          <span>syrax<span class="accent">Studio</span><i>.</i></span>
+        </a>
+
+        <p>Diseño, desarrollo y tecnología con propósito.</p>
+
+        <span>
+          © <span id="year">2027</span> syraxStudio · Chile
+        </span>
+      </div>
+    </footer>
+
+    <script is:inline src={asset("main.js?v=3")}></script>
+  </body>
+</html>

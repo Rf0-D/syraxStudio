@@ -20,3 +20,36 @@ body{isolation:isolate}
 main>.hero,main>.section,main>.strip>.wrap,main>.solutions>.wrap,main>.contact>.wrap,footer>.wrap{position:relative;z-index:2}
 @media(pointer:coarse){#pointer-halo{width:300px;height:300px}}
 @media(prefers-reduced-motion:reduce){#pointer-halo{display:none!important}}
+
+
+
+
+/* ==========================================
+   CONTACT FORM STATES
+   ========================================== */
+
+#result {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#result[data-state="success"] {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+#result[data-state="error"] {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+#submit-brief:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
